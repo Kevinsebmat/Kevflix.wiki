@@ -3,3 +3,5 @@
 3. Trending Now List
 4. Continue Watching List
 5. Search Bar
+6. Watch Again List
+7. My List
