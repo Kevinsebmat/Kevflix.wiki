@@ -4,3 +4,4 @@
 4. Search Bar
 5. Genres
 6. My List
+7. Production README
