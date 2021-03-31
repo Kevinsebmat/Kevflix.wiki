@@ -11,7 +11,7 @@
 
 | **column name ** | data type | details                   |   |   |
 |------------------|-----------|---------------------------|---|---|
-| `id`             | integer   | not null, primary key     |   |   |
-| `media_title`    | string    | not null                  |   |   |
+| `content_id`             | integer   | not null, primary key, unique     |   |   |
+| `content_title`    | string    | not null                  |   |   |
 | `director_id`    | string    | not null, indexed, unique |   |   |
 | `body`           | string    | not null, indexed, unique |   |   |
