@@ -19,3 +19,4 @@
 | `release_date`  | string    | not null              |
 | `director_id`   | string    | not null              |
 | `episode`       | string    | not null              |
+| `length`        | string    | not null              |
