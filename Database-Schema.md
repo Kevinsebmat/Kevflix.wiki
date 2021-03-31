@@ -9,9 +9,11 @@
 
 ## `media`
 
-| **column name ** | data type | details                   |   |   |
-|------------------|-----------|---------------------------|---|---|
-| `content_id`             | integer   | not null, primary key, unique     |   |   |
-| `content_title`    | string    | not null                  |   |   |
-| `director_id`    | string    | not null, indexed, unique |   |   |
-| `body`           | string    | not null, indexed, unique |   |   |
+| **Media Table** | data type | details               |
+|-----------------|-----------|-----------------------|
+| `media_id`      | integer   | not null, primary key |
+| `title`         | string    | not null              |
+| `genre`         | string    | not null              |
+| `release_date`  | string    | not null              |
+| `director_id`   | string    | not null              |
+| `episode`       | string    | not null              |
