@@ -1,3 +1,5 @@
+## `Users`
+
 | **User Table**    | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `user_id`         | integer   | not null, primary key     |
@@ -7,7 +9,7 @@
 | `user_email`      | string    | not null, indexed, unique |
 | `user_phone`      | string    | not null, indexed, unique |
 
-## `media`
+## `Media`
 
 | **Media Table** | data type | details               |
 |-----------------|-----------|-----------------------|
