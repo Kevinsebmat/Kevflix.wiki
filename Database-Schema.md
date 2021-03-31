@@ -1,11 +1,11 @@
-| **column name **  | data type | details                   |
+| **User Table**    | data type | details                   |
 |-------------------|-----------|---------------------------|
-| `id`              | integer   | not null, primary key     |
+| `user_id`         | integer   | not null, primary key     |
 | `password_digest` | string    | not null                  |
-| `username`        | string    | not null, indexed, unique |
+| `user_name`       | string    | not null, indexed, unique |
 | `session_token`   | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |
-| `phone`           | string    | not null, indexed, unique |
+| `user_email`      | string    | not null, indexed, unique |
+| `user_phone`      | string    | not null, indexed, unique |
 
 ## `media`
 
