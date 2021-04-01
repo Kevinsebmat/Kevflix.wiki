@@ -1,4 +1,5 @@
 ```javascript
+
 {
     entities: {
         users::{
@@ -13,9 +14,21 @@
 
     },
 
-    session: {
+    media::{
+        2: {
+          media_id:2,
+          title: 'Cool Guy',
+          genre: 'Action',
+          release_date: '10-31-2019',
+          director_id: 3,
+          length: 27:30,
+          episode: 2
+        }
 
-    },
+    }
+
+}
+
 
     errors: {
 
