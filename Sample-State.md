@@ -22,7 +22,7 @@
 
     },
 
-    media::{
+      media::{
         2: {
           media_id:2,
           title: 'Cool Guy',
