@@ -18,11 +18,9 @@ Splash
 
 
 /Genre/:genreId
-
     * ActionShow
 
 /Genre/:genreId
-
     * Comedy Movies
 
 /Genre/:genreId
