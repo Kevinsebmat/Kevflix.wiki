@@ -1,3 +1,4 @@
+
 /
 Splash
 
@@ -8,20 +9,31 @@ Splash
     SessionForm
 
 /feed
-    mediaIndex
-        mediaIndexItem
+    MediaIndex
+        MediaIndexItem
 
 /users/:userId
+
     ProfileComponent
 
-ChirpIndex
-    ChirpIndexItem
 
-/chirps/new
-    ChirpForm
+/Genre/:genreId
 
-/media/:mediaId
-    MediaShow
+    ActionShow
 
-/chirps/:chirpId/edit
-    ChirpForm
+/Genre/:genreId
+
+    Comedy Movies
+
+/Genre/:genreId
+
+    Horror Movies
+
+/Genre/:genreId
+
+    Romance Movies
+
+/Genre/:genreId
+
+    Documentaries
+
