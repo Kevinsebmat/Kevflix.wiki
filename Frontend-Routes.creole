@@ -20,14 +20,14 @@ Splash
     * ActionShow
 
 /Genre/:genreId
-    * Comedy Movies
+    * ComedyShow
 
 /Genre/:genreId
-    * Horror Movies
+    * HorrorShow
 
 /Genre/:genreId
-    * Romance Movies
+    * RomanceShow
 
 /Genre/:genreId
-    * Documentaries
+    * DocumentariesShow
 
