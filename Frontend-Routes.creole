@@ -3,18 +3,17 @@
 Splash
 
 /login
-    SessionForm
+    * SessionForm
     
 /signup
-    SessionForm
+    * SessionForm
 
 /feed
-    MediaIndex
+    * MediaIndex
         MediaIndexItem
 
 /users/:userId
-
-    ProfileComponent
+    * ProfileComponent
 
 
 /Genre/:genreId
@@ -24,14 +23,11 @@ Splash
     * Comedy Movies
 
 /Genre/:genreId
-
     * Horror Movies
 
 /Genre/:genreId
-
     * Romance Movies
 
 /Genre/:genreId
-
     * Documentaries
 
