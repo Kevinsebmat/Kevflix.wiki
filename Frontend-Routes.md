@@ -8,8 +8,8 @@ Splash
     SessionForm
 
 /feed
-    ChirpIndex
-        ChirpIndexItem
+    mediaIndex
+        mediaIndexItem
 
 /users/:userId
     ProfileComponent
@@ -19,9 +19,9 @@ ChirpIndex
 
 /chirps/new
     ChirpForm
-/chirps/:chirpId
 
-    ChirpShow
+/media/:mediaId
+    MediaShow
 
 /chirps/:chirpId/edit
     ChirpForm
