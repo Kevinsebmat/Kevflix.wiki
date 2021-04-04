@@ -8,7 +8,7 @@
 | `session_token`   | integer   | not null              |
 
 
-## `Media`
+## `Movies`
 
 | **column name** | data type | details               |
 |-----------------|-----------|-----------------------|
@@ -19,3 +19,10 @@
 | `description`   | text      | not null              |
 | `rating`        | string    | not null              |
 | `length`        | string    | not null              |
+
+## 'Genres'
+
+| **column name** | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, indexed, primary key |
+| `genre_type`    | string    | not null                       |
