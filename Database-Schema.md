@@ -20,7 +20,7 @@
 | `rating`        | string    | not null              |
 | `length`        | string    | not null              |
 
-## 'Genres'
+## `Genres`
 
 | **column name** | data type | details                        |
 |-----------------|-----------|--------------------------------|
