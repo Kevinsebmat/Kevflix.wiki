@@ -16,7 +16,7 @@
 | `media_id`      | integer   | not null, primary key |
 | `title`         | string    | not null              |
 | `genre`         | string    | not null              |
-| `year`          | string    | not null              |
-| `description`   | string    | not null              |
+| `year`          | integer   | not null              |
+| `description`   | text      | not null              |
 | `rating`        | string    | not null              |
 | `length`        | string    | not null              |
