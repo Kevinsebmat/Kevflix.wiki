@@ -11,12 +11,12 @@
 
 ## `Media`
 
-| **Media Table** | data type | details               |
+| **column name** | data type | details               |
 |-----------------|-----------|-----------------------|
 | `media_id`      | integer   | not null, primary key |
 | `title`         | string    | not null              |
 | `genre`         | string    | not null              |
-| `release_date`  | string    | not null              |
-| `director_id`   | string    | not null              |
-| `episode`       | string    | not null              |
+| `year`          | string    | not null              |
+| `description`   | string    | not null              |
+| `rating`        | string    | not null              |
 | `length`        | string    | not null              |
