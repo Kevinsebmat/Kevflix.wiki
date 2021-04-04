@@ -1,13 +1,12 @@
 ## `Users`
 
-| **User Table**    | data type | details                   |
-|-------------------|-----------|---------------------------|
-| `user_id`         | integer   | not null, primary key     |
-| `password_digest` | string    | not null                  |
-| `user_name`       | string    | not null, indexed, unique |
-| `session_token`   | string    | not null, indexed, unique |
-| `user_email`      | string    | not null, indexed, unique |
-| `user_phone`      | string    | not null, indexed, unique |
+| **column name**   | data type | details               |
+|-------------------|-----------|-----------------------|
+| `id`              | integer   | not null, primary key |
+| `email`           | string    | not null              |
+| `password_digest` | string    | not null              |
+| `session_token`   | integer   | not null              |
+
 
 ## `Media`
 
