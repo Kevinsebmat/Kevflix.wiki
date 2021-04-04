@@ -26,3 +26,13 @@
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, indexed, primary key |
 | `genre_type`    | string    | not null                       |
+
+## `Lists`
+
+| **column name** | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, indexed, primary key |
+| `list_id`       | integer   | not null, indexed, foreign key |
+| `movie_id`      | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null        
