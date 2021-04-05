@@ -6,12 +6,16 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-### Search Bar
-* GET /api/media/:id - returns media by id
+### Genres
+* GET /api/genre/:id - returns the genre index
+* GET /api/media/:id - returns genre by id
 
 ### MyList
-* POST /api/mylist - adds media to List
-* DELETE /api/mylist/:id - removes media from List
-* GET /api/mylist- returns users List
+* GET /api/mylist- shows all lists made by user
+* GET /api/mylist/:id - return specific list made by user
+* POST /api/mylist - creates new list
+* DELETE /api/mylist/:id - removes a list
+* PATCH /api/mylist/:id - edit a list
+
 
 
