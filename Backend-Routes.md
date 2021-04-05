@@ -17,5 +17,9 @@
 * DELETE /api/mylist/:id - removes a list
 * PATCH /api/mylist/:id - edit a list
 
+### Movies
+* GET /api/movies - returns the movie index
+* GET /api/movies/:id - returns movie by id
+
 
 
