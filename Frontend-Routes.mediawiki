@@ -6,7 +6,7 @@ Splash
     * SessionForm
     
 /signup
-    `SessionForm`
+    * `SessionForm`
 
 /feed
     * MediaIndex
