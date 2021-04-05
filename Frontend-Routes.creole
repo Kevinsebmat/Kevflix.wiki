@@ -1,6 +1,6 @@
 
 /
-Splash
+    * Splash
 
 /login
     * SessionForm
@@ -8,13 +8,13 @@ Splash
 /signup
     * `SessionForm`
 
-/feed
-    * MediaIndex
-        MediaIndexItem
+/view/:movieId
+    * MovieItem
 
-/users/:userId
-    * ProfileComponent
-
+/browse
+    * MovieItem
+    * GenreIndex
+    * GenreIndexItem
 
 /Genre/:genreId
     * ActionShow
