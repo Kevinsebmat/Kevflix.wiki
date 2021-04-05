@@ -27,7 +27,7 @@
 | `id`            | integer   | not null, indexed, primary key |
 | `genre_type`    | string    | not null                       |
 
-## `Lists`
+## `List_Movies`
 
 | **column name** | data type | details                        |
 |-----------------|-----------|--------------------------------|
