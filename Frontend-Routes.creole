@@ -16,18 +16,7 @@
     * GenreIndex
     * GenreIndexItem
 
-/Genre/:genreId
-    * ActionShow
-
-/Genre/:genreId
-    * ComedyShow
-
-/Genre/:genreId
-    * HorrorShow
-
-/Genre/:genreId
-    * RomanceShow
-
-/Genre/:genreId
-    * DocumentariesShow
+/browse/:genre/:id
+    * MovieItem
+    * GenreIndexItem
 
