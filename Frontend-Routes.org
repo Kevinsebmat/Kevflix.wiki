@@ -9,7 +9,7 @@
     * SessionForm
 
 /view/:movieId
-    * MovieItem
+    * MovieShow
 
 /browse
     * MovieItem
@@ -19,4 +19,13 @@
 /browse/:genre/:id
     * MovieItem
     * GenreIndexItem
+
+/browse/userList
+    * ListIndex
+    * ListItem
+    * MovieItem
+
+/browse/userList/:id
+    * ListItem
+    * MovieItem
 
