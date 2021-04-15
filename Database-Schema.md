@@ -17,8 +17,8 @@
 | `genre`         | string    | not null              |
 | `year`          | integer   | not null              |
 | `description`   | text      | not null              |
-| `rating`        | string    | not null              |
-| `length`        | string    | not null              |
+| `maturity_rating`        | string    | not null              |
+| `description`        | string    | not null              |
 
 ## `Genres`
 
@@ -27,7 +27,7 @@
 | `id`            | integer   | not null, indexed, primary key |
 | `genre_type`    | string    | not null                       |
 
-## `List_Movies`
+## `List_movies`
 
 | **column name** | data type | details                        |
 |-----------------|-----------|--------------------------------|
@@ -37,7 +37,7 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null        
 
-## `User_List`
+## `List`
 
 | **column name** | data type | details                        |
 |-----------------|-----------|--------------------------------|
